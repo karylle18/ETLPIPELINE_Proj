@@ -1,6 +1,6 @@
 # Philippines Food Prices: ETL Pipeline and Dashboard
 
-This is our final project. We took raw food price data from the Philippines, cleaned it step by step, and made a dashboard so anyone can explore how prices changed over the years.
+This is our final project for ADBMS. We took raw food price data from the Philippines, cleaned it step by step, and made a dashboard so anyone can explore how prices changed over the years.
 
 ## About the data
 
