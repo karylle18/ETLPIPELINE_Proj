@@ -6,6 +6,8 @@ This is our final project for ADBMS. We took raw food price data from the Philip
 
 We used the WFP Philippines Food Prices dataset (about 247,000 rows). It has prices of rice, fish, meat, vegetables and more from markets all over the country, from the year 2000 up to October 2026.
 
+**Dataset Source:** https://data.humdata.org/dataset/wfp-food-prices-for-philippines
+
 ## How the pipeline works
 
 We followed the bronze, silver and gold steps:
